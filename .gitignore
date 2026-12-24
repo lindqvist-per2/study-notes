@@ -1,0 +1,8 @@
+# lindqvist-per2/study-notes
+.obsidian/workspace.json
+.DS_Store
+.env.*.local
+*.bak
+*.swp
+*.log
+coverage/
